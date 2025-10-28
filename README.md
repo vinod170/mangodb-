@@ -1,0 +1,2 @@
+# mangodb-
+Student Management System 
